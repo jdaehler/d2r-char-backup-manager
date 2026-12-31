@@ -1,0 +1,16 @@
+# Settings that the program writes next to itself.
+config.json
+config_*.json
+
+# Packages built by Build-Deploy.ps1.
+_deploy/
+
+# Default folder for backups.
+Backups/
+
+# Working folder of Test-Sandbox.ps1.
+_sandbox/
+
+# Windows
+Thumbs.db
+desktop.ini

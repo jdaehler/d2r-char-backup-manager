@@ -1,0 +1,16 @@
+# Store text files with LF so that checkouts on different systems do not differ.
+* text=auto eol=lf
+
+# Windows scripts are checked out with CRLF, which the command interpreter needs.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files are stored unchanged.
+*.jpg binary
+*.png binary
+*.zip binary
+*.d2s binary
+*.d2i binary
+*.ma0 binary
+*.map binary
